@@ -26,13 +26,9 @@ To identify key business insights and improve decision-making using interactive 
 - Geo Map visualization
 - Drill-down analysis
 
-##  Dashboard Preview
-(Add your screenshot here)
-
 ##  Files Included
 - Superstore.pbix
 - Dataset.xlsx
 - dashboard.png
 
-- 
 https://github.com/vinamrameshram27102000-arch/Sample_Superstore_Dashboard_Power_BI/blob/main/image.png
